@@ -5,14 +5,14 @@ Compiling mumble 1.4.0 plugin branch from krzmbrzl on a debian testing (bullseye
 
 as root:
 ```bash
-apt-get install build-essentials pkg-config qttools5-dev g++-multilib libssl-dev protobuf-c-compiler
+apt-get install build-essential pkg-config qttools5-dev g++-multilib libssl-dev protobuf-c-compiler
 apt-get install libluajit-5.1-dev protobuf-c-compiler libprotobuf-c-dev libssl-dev libopus-dev libev-dev
 ```
 
 as ordinary user:
 ```bash
 # only the first time run:
-git checkout https://github.com/Krzmbrzl/mumble.git
+git clone https://github.com/Krzmbrzl/mumble.git
 cd mumble
 git remote add Krzmbrzl https://github.com/Krzmbrzl/mumble.git
 

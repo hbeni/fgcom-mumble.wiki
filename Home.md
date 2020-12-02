@@ -33,4 +33,4 @@ make clean && make
 
 After that, install fgcom-mumble:
 `build$ ./mumble ../../FGCom-mumble/fgcom-mumble-client-binOnly-0.7.0.zip`
-Then activate the plugin from mumbles settings dialog and connect to the server. You should be ready to go!
+Then start mumble (`build$ ./mumble`), activate the plugin from mumbles settings dialog and connect to the server. You should be ready to go!

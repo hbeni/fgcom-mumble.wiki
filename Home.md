@@ -31,6 +31,6 @@ cmake -Dbundled-poco=ON ..
 make clean && make
 
 
-After that, install fgcom-mumble:
+After that, install fgcom-mumble (or copy the `fgcom-mumble.so` manually to `build/plugins/`):
 `build$ ./mumble ../../FGCom-mumble/fgcom-mumble-client-binOnly-0.7.0.zip`
 Then start mumble (`build$ ./mumble`), activate the plugin from mumbles settings dialog and connect to the server. You should be ready to go!

@@ -4,6 +4,9 @@ Prerequisite is a running murmur server >= 1.4.0, a java runtime and the install
 For infos on how to compile mumble and murmur, see the page [Compiling-mumble-1.4.0-plugin-branch-from-krzmbrzl-on-a-debian-testing-(bullseye)-system](https://github.com/hbeni/fgcom-mumble/wiki/Compiling-mumble-1.4.0-plugin-branch-from-krzmbrzl-on-a-debian-testing-(bullseye)-system), as well as mumbles documentation.
 Compiling/Install instructions for the plugin are in our [projects Readme](https://github.com/hbeni/fgcom-mumble/blob/master/README.md).
 
+Since the 0.8.0 release, you can install mumble and the plugin into a dedicated virtual machine, which greatly simplifies the installation.
+You just need to enable accepting remote messages in the `fgcom-mumble.ini` (placed in your homedir, see the projects readme) and tell flightgear to send the messages there in the `--generic=socket,out,10,<YOUR-VM-IP-HERE>,16661,udp,fgcom-mumble` parameter.
+
 ***
 ## Local test setup
 

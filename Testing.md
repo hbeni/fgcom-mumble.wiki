@@ -5,6 +5,7 @@ For infos on how to compile mumble and murmur, see the page [Compiling-mumble-1.
 Compiling/Install instructions for the plugin are in our [projects Readme](https://github.com/hbeni/fgcom-mumble/blob/master/README.md).
 
 ***
+## Local test setup
 
 First start two mumble instances by invoking from a terminal: `mumble -m`.
 The plugin will report the instance's UDP server port to mumbles chat window, which you will need later.
@@ -20,3 +21,10 @@ If you want to play around with location, you should first pick locations next t
 
 If you now hit the PTT button of any radio, you should be able to receive the transmission (ie your voice).
 If not, follow the trouble shooting hints in the [projects Readme](https://github.com/hbeni/fgcom-mumble/blob/master/README.md) and revisit the plugin state of the mumble instances (look at the chat windows, look at mumble client comments)
+
+***
+## Echotest
+
+If the server supports it (ie. it is running an instance of the recorder bot + a bot manager in the background) you may try the echo bot:
+- tune the frequency `911.00` and start talking (press PTT)
+- As soon as you release PTT, the server should spawn a fresh replaybot directly on top of your location, playing once what you have just said.

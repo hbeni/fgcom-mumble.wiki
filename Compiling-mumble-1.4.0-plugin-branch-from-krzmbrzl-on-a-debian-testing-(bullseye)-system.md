@@ -3,7 +3,7 @@ Compiling mumble 1.4.0 plugin branch from krzmbrzl on a debian testing (bullseye
 
 as root:
 ```bash
-apt-get install build-essential pkg-config qttools5-dev g++-multilib libssl-dev protobuf-c-compiler
+apt-get install build-essential pkg-config qttools5-dev g++-multilib libssl-dev protobuf-c-compiler libpoco-dev
 apt-get install libluajit-5.1-dev protobuf-c-compiler libprotobuf-c-dev libssl-dev libopus-dev libev-dev
 ```
 

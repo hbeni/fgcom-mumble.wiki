@@ -4,6 +4,8 @@ Compiling mumble 1.4.0 on a debian testing (bullseye) system
 :information_source: **NOTE:** the pull request was merged into mumbles mainline, so you can use mumbles main GIT repository.
 :information_source: This guide may be out of date. The mumble build instructions can be found here: https://github.com/mumble-voip/mumble/tree/master/docs/dev/build-instructions
 
+------
+
 Install prerequisites as root:
 ```bash
 apt-get install build-essential pkg-config qttools5-dev g++-multilib libssl-dev protobuf-c-compiler libpoco-dev

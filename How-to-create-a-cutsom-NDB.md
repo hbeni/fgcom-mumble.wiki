@@ -10,7 +10,7 @@ We basicly use the python script to generate a morse code in wav form.
 Using `ffmpeg` we convert that to an ogg file.
 At the end, we just feed the ogg to the playback bot :)
 
-Let's spawn an NDB with code ESBC located at the nepal everest base camp:  
+Let's spawn an NDB with code ESBC located at the nepal everest base camp, dih-dah'ing at 314kHz:  
 `beni@fgcom:~/fgcom-mumble/server$ ./makeNDB.sh ESBC .314 28.007222 86.859444`
 
 

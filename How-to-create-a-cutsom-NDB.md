@@ -1,11 +1,11 @@
 This article will show you a small script to easily create your custom NDB with morse code replay :)
 
-**Prerequisites**
+## Prerequisites
 * FGCom-mumble server side bot files, and their prerequisites
 * ffmpeg
 * python2.7 and morsewav.py from https://github.com/cardre/morsewav.py
 
-**Build the morsecode**  
+## Build the morsecode
 We basicly use the python script to generate a morse code in wav form.
 Using `ffmpeg` we convert that to an ogg file.
 At the end, we just feed the ogg to the playback bot :)
@@ -14,7 +14,7 @@ Let's spawn an NDB with code ESBC located at the nepal everest base camp:
 `beni@fgcom:~/fgcom-mumble/server$ ./makeNDB.sh ESBC .314 28.007222 86.859444`
 
 
-**Helper script**
+## Helper script
 ```bash
 #!/bin/bash
 #

@@ -11,7 +11,7 @@ Using `ffmpeg` we convert that to an ogg file.
 At the end, we just feed the ogg to the playback bot :)
 
 Let's spawn an NDB with code ESBC located at the nepal everest base camp, dih-dah'ing at 314kHz:  
-`beni@fgcom:~/fgcom-mumble/server$ ./makeNDB.sh ESBC .314 28.007222 86.859444`
+`beni@fgcom:~/fgcom-mumble/server$ ./makeNDB.sh ESBC --frq=0.314 --lat=28.007222 --lon=86.859444`
 
 
 ## Helper script
@@ -22,14 +22,11 @@ Let's spawn an NDB with code ESBC located at the nepal everest base camp, dih-da
 #
 # Call this in the location where the playback bot lives (ie in fgcom-mumble/server/)
 #
-# Usage:   `makeNDB.sh <ID> <FRQ-MHz> <lat> <lon>`
-# Example: `makeNDB.sh ESBC 0.314 28.007222 86.859444`  # everest south base camp, 314kHz
+# Usage:   `makeNDB.sh <ID> <--bot-options>`
+# Example: `makeNDB.sh ESBC --frq=0.314 --lat=28.007222 --lon=86.859444`  # everest south base camp, 314kHz
 
-[[ -z "$4" ]] && echo "Usage: $0 <ID> <FRQ-MHz> <lat> <lon>" && exit 1
+[[ -z "$4" ]] && echo "Usage: $0 <ID> <--bot-options>" && exit 1
 id=$1;shift
-frq=$1;shift
-lat=$1;shift
-lon=$1;shift
 
 # check for commands
 for neededProg in python ffmpeg morsewav.py luajit openssl
@@ -38,7 +35,7 @@ do
 done
 [ ! -f fgcom-radio-playback.bot.lua ] && echo "fgcom-radio-playback.bot.lua not found" && exit 1
 
-echo "Creating NDB $id, sending on $frq, located at $lat,$lon"
+echo "Creating NDB $id, bot options: $@"
 
 # Generate morse code WAV file
 audio_file="/tmp/fgcom-ndb-$id"
@@ -56,7 +53,7 @@ openssl req -new -sha256 -key ${audio_file}-bot.key -out ${audio_file}-bot.csr -
 openssl x509 -req -in ${audio_file}-bot.csr -signkey ${audio_file}-bot.key -out ${audio_file}-bot.pem 2> /dev/null
 
 # Spawn the bot (additional args to the script will be passed to the bot call)
-luajit fgcom-radio-playback.bot.lua --sample=${audio_file}.ogg --callsign=NDB:$id --frq=$frq --lat=$lat --lon=$lon --hgt=15 --cert=${audio_file}-bot.pem --key=${audio_file}-bot.key --ttl=21600 $@
+luajit fgcom-radio-playback.bot.lua --sample=${audio_file}.ogg --callsign=NDB:$id --hgt=15 --cert=${audio_file}-bot.pem --key=${audio_file}-bot.key --ttl=21600 $@
 
 
 # finally cleanup

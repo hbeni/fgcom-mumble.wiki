@@ -5,7 +5,7 @@ For infos on how to compile mumble and murmur, see the page [Compiling-mumble-1.
 Compiling/Install instructions for the plugin are in our [projects Readme](https://github.com/hbeni/fgcom-mumble/blob/master/README.md).
 
 Since the 0.8.0 release, you can install mumble and the plugin into a dedicated virtual machine, which greatly simplifies the installation.
-You just need to enable accepting remote messages in the `fgcom-mumble.ini` (placed in your homedir, see the projects readme) and tell flightgear to send the messages there in the `--generic=socket,out,10,<YOUR-VM-IP-HERE>,16661,udp,fgcom-mumble` parameter.
+You just need to enable accepting remote messages in the `fgcom-mumble.ini` (placed in your homedir, see the projects readme) and tell flightgear to send the messages there in FGFS Addons config settings dialog.
 
 ***
 ## Local test setup

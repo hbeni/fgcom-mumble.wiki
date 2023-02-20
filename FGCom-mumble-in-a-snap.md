@@ -4,8 +4,8 @@ This is probably an easy and good solution until native mumble 1.4 packages reac
 
 On debian:
 ```
-# apt install snapd
-# snap install mumble
+~# apt install snapd
+~# snap install mumble
 ```
 then follow the [normal installation procedure](https://github.com/hbeni/fgcom-mumble#install--setup-for-the-client) for the plugin.
 

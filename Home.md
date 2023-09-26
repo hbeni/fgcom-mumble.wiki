@@ -10,7 +10,7 @@ See the table of contents on the right side for more pages.
 Testing](https://github.com/hbeni/fgcom-mumble/wiki/Compiling-mumble-1.4.0-plugin-branch-from-krzmbrzl-on-a-debian-testing-(bullseye)-system)
 - Testing hints:
   - [Testing](https://github.com/hbeni/fgcom-mumble/wiki/Testing)
-  - Utilizing RadioGUI for testing: https://www.youtube.com/watch?v=boHsPVTSddk
+  - Video Utilizing RadioGUI for testing: https://www.youtube.com/watch?v=boHsPVTSddk
 
 
 **Links:**

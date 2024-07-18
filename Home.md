@@ -4,6 +4,7 @@ See the table of contents on the right side for more pages.
 
 **Sticky:**
 - Install hints:
+  - Linux: Debian 13 (trixie) has a native 1.5 client now; just `aptitude install mumble`
   - Linux: Install/run FGCom-mumble [using precompiled snap containers](https://github.com/hbeni/fgcom-mumble/wiki/FGCom-mumble-in-a-snap)
   - Linux: [Compiling mumble 1.4.0 on a debian testing (bullseye) system](https://github.com/hbeni/fgcom-mumble/wiki/Compiling-mumble-1.4.0-plugin-branch-from-krzmbrzl-on-a-debian-testing-(bullseye)-system)
   - Install video: https://www.youtube.com/watch?v=jTRzfVfkgZE

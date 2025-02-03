@@ -61,6 +61,9 @@ As you might noticed, the above start scripts have parameters.
 
 ### Adjust your webserver
 In case you are running a webserver to serve the fgcom-mumble server status page, you also want to adapt your webserver.
+The normal way to do this is to setup vhosts, so your webserver can differentiate between hosts by the domain name used; each domain then serves the instances `statuspage/` folder as webroot.
+
+If this is not possible, you can also setup a multisite served by one webroot on a single domain:
 - Instruct your webserver to:
   - serve a common folder (like `/var/www/`)
   - to follow links

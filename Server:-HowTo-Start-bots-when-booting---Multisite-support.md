@@ -44,6 +44,8 @@ And then add to the user crontab (`~$ crontab -e`):
 @reboot /home/beni/runbots.sh
 ```
 
+Alternatively to crontab, you also might install a proper systemd unit file...
+
 
 ## How to do a multi instance setup
 Sometimes it could be beneficial to run a set of bots for multiple different mumble servers (like a dev and production environment).

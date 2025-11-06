@@ -1,5 +1,44 @@
 This is a brief testing guide.
 
+# Normal client testing
+Prerequisites is a mumble client with FGCom-mumble plugin installed and activated and a java runtime.
+For installation instructions please see: https://github.com/hbeni/fgcom-mumble#install--setup-for-the-client  
+Grab the latest release here: https://github.com/hbeni/fgcom-mumble/releases
+
+We will be using a mumble server, hosting the FGCom-mumble bots for this, so this is also needed.
+There should be a test server running on `fgcom.hallinger.org`.
+
+1. **Start your mumble client**   
+   Your mumble client chat window should have messages starting with "FGCOM-Mumble" showing. If this is not the case: verify you installed and activated (checkbox needs a tick!) the plugin. After the fist start of mumble after installing, you might need a restart of our mumble client.
+2. **Join the test server**, then **join the channel** `fgcom-mumble`.
+   
+3. **Start the java RadiGUI**.  
+  The RadioGUI is a jar-packaged FGCom-mumble client application and can be retrieved from the release page.  
+  Once started, adjust your callsign (top left), pick a suitable location and hit the "connect" button. The red indicator should turn green.
+
+4. **Verify your connection**
+  The mumble chat window should now have printed a new message, stating that a client connected to its port (`16661` by default).  
+  If there is a _FGCOM-Status_-bot running in the channel, click on its user comment bubble and it will tell you where the statuspage is.  
+  Go to the site and look for your callsign. It should turn up after a few seconds - if it takes longer then a minute, something is wrong.  
+  When you see your callsign there, you can also see your tuned frequencies, which should match the ones you have in the RadioGUI.
+
+At this point you verified your basic setup :partying_face: :fireworks: 
+
+5. **Conduct a Radio echo test**
+  If there is a _FGCOM-Recorder_-bot running in the channel, you can try a echo test:
+  In RadioGUI, tune the frequency `910.00` (enter into the right standby field, then transfer to the active one, like in bendix king radio).  
+  Press and hold the PTT button, and say something funny for some seconds.  
+  If all is well, a replay bot will spawn at your position and radio back to you what you have said - now you know you can be heard and also you hear others.
+
+All is done now. You can fully participate using the RadioGUI.  
+While RadioGUI is already fun, you probably want to fly with a plane. If you use FlightGear, you need to install the FGCom-mumble flightgear addon and then start flightgear. It should automatically connect to the mumble-plugin (which should be visible in the mumble chat window, like described above). Note that the radios in flightgear need to be powered on and be serviceable, because FGCom-mumble simlates electric outtakes.
+
+
+
+
+------------------------------
+# Local-only testing (advanced)
+
 Prerequisite is a running murmur server >= 1.4.0, a java runtime and the installed plugin.
 For infos on how to compile mumble and murmur, see the page [Compiling-mumble-1.4.0-plugin-branch-from-krzmbrzl-on-a-debian-testing-(bullseye)-system](https://github.com/hbeni/fgcom-mumble/wiki/Compiling-mumble-1.4.0-plugin-branch-from-krzmbrzl-on-a-debian-testing-(bullseye)-system), as well as mumbles documentation.
 Compiling/Install instructions for the plugin are in our [projects Readme](https://github.com/hbeni/fgcom-mumble/blob/master/README.md).
